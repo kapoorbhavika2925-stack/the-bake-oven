@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bake Oven | Bakery in Tilak Nagar, Indore</title>
+<meta name="description" content="The Bake Oven in Tilak Nagar, Indore: custom celebration cakes, warm pastries and daily baked snacks. Open 11 AM to 11 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--bg:#FFF8F0;--sand:#F5EBE0;--card:#FFFFFF;--head:#4A2C2A;--body:#6D4C41;--accent:#D97736;--accent-h:#B85D22;--wa:#25D366;--wa-h:#1EBE5D;--shadow:0 6px 22px rgba(74,44,42,.12);--grad:linear-gradient(135deg,#F2C9A0,#D97736)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--body);line-height:1.65}
+h1,h2,h3,.brand{font-family:'Playfair Display',serif;color:var(--head);line-height:1.2}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.alt{background:var(--sand)}
+.sec-head{text-align:center;max-width:620px;margin:0 auto 40px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:50px;border:0;font:600 1rem 'Plus Jakarta Sans',sans-serif;cursor:pointer;color:#fff;background:var(--accent);transition:background .2s,transform .2s}
+.btn:hover{background:var(--accent-h);transform:translateY(-2px)}
+.btn.wa{background:var(--wa)}.btn.wa:hover{background:var(--wa-h)}
+.btn.ghost{background:transparent;border:2px solid #fff}.btn.ghost:hover{background:rgba(255,255,255,.15)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,248,240,.96);backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(74,44,42,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-size:1.6rem;font-weight:700;color:var(--head)}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:30px;list-style:none;align-items:center}
+.links a{font-weight:500;color:var(--head);padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+.links a:hover{color:var(--accent);border-color:var(--accent)}
+.burger{display:none;background:none;border:0;font-size:1.5rem;color:var(--head);cursor:pointer;padding:8px}
+/* hero */
+#home{min-height:88vh;display:flex;align-items:center;color:#FFF8F0;padding:80px 0;background:linear-gradient(135deg,#4A2C2A,#D97736);position:relative;overflow:hidden}
+#home .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#home::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(54,30,28,.92) 15%,rgba(74,44,42,.55) 100%)}
+#home .wrap{position:relative;z-index:2}
+#home h1{color:#FFF8F0;font-size:clamp(2.3rem,6vw,4rem);max-width:720px;margin-bottom:18px}
+#home p{max-width:560px;font-size:1.12rem;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.badge-row{margin-top:28px;font-weight:600;font-size:.95rem}
+.badge-row i{color:#FFC26B}
+/* media container */
+.media{background:var(--grad);position:relative;overflow:hidden}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:36px}
+.tab{padding:10px 22px;border-radius:50px;border:2px solid var(--accent);background:transparent;color:var(--accent-h);font:600 .95rem 'Plus Jakarta Sans',sans-serif;cursor:pointer;transition:all .2s}
+.tab:hover{background:rgba(217,119,54,.1)}
+.tab.active{background:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:var(--card);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:opacity .3s,transform .3s}
+.card.hide{opacity:0;transform:scale(.96)}
+.card .media{height:210px}
+.card .body{padding:20px;display:flex;flex-direction:column;flex:1;gap:8px}
+.cat{align-self:flex-start;background:var(--sand);color:var(--accent-h);font-size:.78rem;font-weight:600;padding:3px 12px;border-radius:50px}
+.card h3{font-size:1.2rem}
+.card p{font-size:.93rem;flex:1}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.price{font-weight:600;color:var(--head);font-size:1.08rem}
+.card .btn{padding:9px 18px;font-size:.88rem}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:48px}
+.about .media{height:380px;border-radius:20px;box-shadow:var(--shadow)}
+.about h2{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:14px}
+.about p+p{margin-top:12px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.feat article{background:var(--card);padding:26px 22px;border-radius:16px;box-shadow:var(--shadow)}
+.feat i{font-size:1.5rem;color:var(--accent);margin-bottom:12px}
+.feat h3{font-size:1.1rem;margin-bottom:6px}
+.feat p{font-size:.92rem}
+/* contact */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.panel{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:30px}
+.panel h3{font-size:1.4rem;margin-bottom:18px}
+.field{margin-bottom:16px}
+label{display:block;font-weight:600;font-size:.92rem;color:var(--head);margin-bottom:5px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #E0CDBB;border-radius:10px;background:#FFFCF8;font:inherit;color:var(--head)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(217,119,54,.2)}
+textarea{min-height:100px;resize:vertical}
+.err{display:none;color:#B3261E;font-size:.85rem;margin-top:4px}
+.field.bad .err{display:block}.field.bad input,.field.bad select{border-color:#B3261E}
+#ok{display:none;text-align:center;padding:10px 0}
+#ok i.big{font-size:2.6rem;color:var(--wa);margin-bottom:10px}
+#ok p{margin:10px 0 18px}
+.info{list-style:none;margin-bottom:20px}
+.info li{display:flex;gap:14px;margin-bottom:14px}
+.info i{color:var(--accent);width:20px;margin-top:5px}
+.info a:hover{color:var(--accent)}
+.map{border-radius:14px;overflow:hidden;margin-top:22px;height:280px;background:var(--grad)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+/* footer */
+footer{background:#4A2C2A;color:#FFF8F0;padding:56px 0 24px}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:36px;margin-bottom:34px}
+footer h3{color:#FFF8F0;font-size:1.15rem;margin-bottom:12px}
+footer ul{list-style:none}footer li{margin-bottom:6px}
+footer a:hover{color:#FFC26B}
+.copy{border-top:1px solid rgba(255,248,240,.2);padding-top:20px;text-align:center;font-size:.88rem}
+.float{position:fixed;right:20px;bottom:20px;z-index:60;width:54px;height:54px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.7rem;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:.92;transition:transform .2s,background .2s}
+.float:hover{background:var(--wa-h);transform:scale(1.08);opacity:1}
+/* responsive */
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.feat{grid-template-columns:repeat(2,1fr)}.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){
+ section{padding:60px 0}
+ .burger{display:block}
+ .links{position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);box-shadow:0 10px 16px rgba(74,44,42,.12);max-height:0;overflow:hidden;transition:max-height .35s ease}
+ .links.open{max-height:300px}
+ .links a{display:block;padding:14px 24px;border:0}
+ .grid,.feat,.about,.split,.fgrid{grid-template-columns:1fr}
+ .about .media{height:260px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a href="#home" class="brand">The Bake <span>Oven</span></a>
+  <button class="burger" id="burger" aria-label="Toggle Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <ul class="links" id="links">
+   <li><a href="#home">Home</a></li>
+   <li><a href="#menu">Menu</a></li>
+   <li><a href="#about">About</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+ </div>
+</header>
+
+<main>
+<section id="home">
+ <img class="bg" src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1600&q=80" alt="Warm freshly baked breads and pastries on a bakery counter" onerror="this.style.display='none'">
+ <div class="wrap">
+  <h1>Freshly Baked Happiness in Tilak Nagar</h1>
+  <p>Small-batch baking every single day, custom birthday and anniversary cakes made to your taste, and a warm counter that stays open until 11:00 PM.</p>
+  <div class="cta">
+   <a href="#menu" class="btn">Explore Our Menu</a>
+   <a href="https://wa.me/916232263342?text=Hi%20The%20Bake%20Oven!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn wa ghost"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</a>
+  </div>
+  <p class="badge-row"><i class="fa-solid fa-star"></i> 4.9 rated by 200+ happy local reviewers</p>
+ </div>
+</section>
+
+<section id="menu" class="alt">
+ <div class="wrap">
+  <div class="sec-head"><h2>Our Menu</h2><p>From celebration cakes to a quick evening bite, everything is baked fresh in our Tilak Nagar kitchen.</p></div>
+  <div class="tabs" role="group" aria-label="Menu categories">
+   <button class="tab active" data-f="all">All</button>
+   <button class="tab" data-f="Custom Cakes">Custom Cakes</button>
+   <button class="tab" data-f="Pastries">Pastries</button>
+   <button class="tab" data-f="Savory Snacks">Savory Snacks</button>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap">
+  <div class="about">
+   <div class="media"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80" alt="Baker shaping fresh loaves in a bakery kitchen" loading="lazy" onerror="this.style.display='none'"></div>
+   <div>
+    <h2>Baked for the neighbourhood</h2>
+    <p>The Bake Oven began with a simple idea: the families of Tilak Nagar and Savindnagar deserve cakes and snacks that taste homemade and look special. We bake in small batches, keep our kitchen spotless, and make every celebration cake to order.</p>
+    <p>Whether you are picking up a slice after dinner or planning a birthday for forty guests, you will find a friendly face at the counter and something warm from the oven.</p>
+   </div>
+  </div>
+  <div class="feat">
+   <article><i class="fa-solid fa-bread-slice"></i><h3>Freshly Baked Daily</h3><p>Baked in small batches every morning for peak freshness.</p></article>
+   <article><i class="fa-solid fa-cake-candles"></i><h3>Custom Celebration Cakes</h3><p>Personalized flavors and designs for birthdays &amp; events.</p></article>
+   <article><i class="fa-solid fa-star"></i><h3>4.9★ Rated Local Favorite</h3><p>Trusted by 200+ happy neighborhood customers.</p></article>
+   <article><i class="fa-solid fa-clock"></i><h3>Open Daily Till 11 PM</h3><p>Convenient 11:00 AM – 11:00 PM hours for evening cravings.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="alt">
+ <div class="wrap">
+  <div class="sec-head"><h2>Order a Cake or Visit Us</h2><p>Tell us what you are celebrating and we will confirm the details on WhatsApp.</p></div>
+  <div class="split">
+   <div class="panel">
+    <h3>Custom Cake &amp; Order Inquiry</h3>
+    <form id="form" novalidate>
+     <div class="field" id="f-name"><label for="name">Full Name</label><input id="name" type="text" autocomplete="name"><span class="err">Please enter your full name.</span></div>
+     <div class="field" id="f-phone"><label for="phone">Phone Number</label><input id="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel-national"><span class="err">Enter a valid 10-digit phone number.</span></div>
+     <div class="field"><label for="type">Occasion / Order Type</label>
+      <select id="type"><option>Birthday Cake</option><option>Anniversary Cake</option><option>Custom Theme Cake</option><option>Pastries &amp; Party Snacks</option></select></div>
+     <div class="field"><label for="notes">Cake Flavor / Weight / Notes</label><textarea id="notes" placeholder="e.g. Chocolate truffle, 1 kg, message: Happy Birthday Riya"></textarea></div>
+     <div class="field" id="f-date"><label for="date">Preferred Pickup / Delivery Date</label><input id="date" type="date"><span class="err">Please choose a date from today onwards.</span></div>
+     <button type="submit" class="btn" style="width:100%;justify-content:center">Send Inquiry</button>
+    </form>
+    <div id="ok" role="status">
+     <i class="fa-solid fa-circle-check big"></i>
+     <h3>Thank you, <span id="ok-name"></span>!</h3>
+     <p>Your inquiry is ready. If WhatsApp did not open automatically, tap the button below to send it to us.</p>
+     <a id="ok-link" class="btn wa" target="_blank" rel="noopener" href="#"><i class="fa-brands fa-whatsapp"></i> Send on WhatsApp</a>
+     <p><button type="button" class="tab" id="again">Place another inquiry</button></p>
+    </div>
+   </div>
+   <div class="panel">
+    <h3>Visit Us</h3>
+    <ul class="info">
+     <li><i class="fa-solid fa-location-dot"></i><span>198, Tilak Nagar Main Rd, Savindnagar, Tilak Nagar, Indore, Madhya Pradesh 452018</span></li>
+     <li><i class="fa-solid fa-phone"></i><a href="tel:+916232263342">+91 62322 63342</a></li>
+     <li><i class="fa-solid fa-clock"></i><span>Monday – Sunday: 11:00 AM – 11:00 PM</span></li>
+    </ul>
+    <a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/?q=The+Bake+Oven+198+Tilak+Nagar+Main+Rd+Indore"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
+    <div class="map"><iframe title="Map showing The Bake Oven in Tilak Nagar, Indore" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=198%20Tilak%20Nagar%20Main%20Rd,%20Savindnagar,%20Indore&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><h3>The Bake Oven</h3><p>Custom celebration cakes, warm pastries and daily baked snacks in Tilak Nagar, Indore.</p></div>
+   <div><h3>Quick Links</h3><ul><li><a href="#home">Home</a></li><li><a href="#menu">Menu</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
+   <div><h3>Find Us</h3><p>198, Tilak Nagar Main Rd, Savindnagar, Tilak Nagar, Indore, Madhya Pradesh 452018</p><p>Daily: 11:00 AM – 11:00 PM</p><p><a href="tel:+916232263342">+91 62322 63342</a></p></div>
+  </div>
+  <p class="copy">© 2026 The Bake Oven, Indore. All Rights Reserved.</p>
+ </div>
+</footer>
+
+<a class="float" href="https://wa.me/916232263342?text=Hi%20The%20Bake%20Oven!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Chat with The Bake Oven on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script>
+(function(){
+ var U='https://images.unsplash.com/photo-';
+ var items=[
+  ['Custom Cakes','Belgian Chocolate Truffle Cake','Layers of moist cocoa sponge and silky Belgian chocolate ganache, finished with a glossy truffle glaze.','₹550 onwards','1578985545062-69928b1d9587','Rich chocolate truffle cake with glossy ganache'],
+  ['Custom Cakes','Fresh Fruit & Cream Celebration Cake','Light vanilla sponge with whipped cream and a generous crown of seasonal fresh fruit.','₹600 onwards','1464349095431-e9a21285b5f3','Cream cake topped with fresh seasonal fruit'],
+  ['Custom Cakes','Red Velvet Anniversary Cake','Soft red velvet layers with tangy cream cheese frosting, made for romantic evenings.','₹650 onwards','1586788680434-30d324b2d46f','Red velvet cake with cream cheese frosting'],
+  ['Pastries','Classic Black Forest Pastry','Chocolate sponge, whipped cream and cherries, topped with fine dark chocolate shavings.','₹85','1488477181946-6428a0291777','Black forest pastry slice with cherries'],
+  ['Pastries','Hazelnut Rocher Pastry','Crunchy hazelnut praline over smooth chocolate mousse and a soft cocoa base.','₹110','1563729784474-d77dbb933a9e','Chocolate hazelnut pastry on a plate'],
+  ['Pastries','Baked Blueberry Cheesecake Slice','Creamy baked cheesecake on a buttery biscuit crust with a tangy blueberry topping.','₹140','1533134242443-d4fd215305ad','Slice of baked blueberry cheesecake'],
+  ['Savory Snacks','Crispy Paneer Puff Patty','Flaky golden puff pastry filled with spiced paneer and onions, baked fresh all day.','₹45','1601050690597-df0568f70950','Golden baked puff patty with savory filling'],
+  ['Savory Snacks','Baked Veg Cheese Croissant','Buttery layered croissant stuffed with garden vegetables and melted cheese.','₹90','1555507036-ab1f4038808a','Golden croissant fresh from the oven'],
+  ['Savory Snacks','Herb & Garlic Focaccia Bread','Soft, olive-oil-rich focaccia with roasted garlic, herbs and a crisp golden crust.','₹120','1509440159596-0249088772ff','Herb and garlic focaccia bread']
+ ];
+ var grid=document.getElementById('grid');
+ function esc(s){return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;');}
+ items.forEach(function(it,i){
+  var c=document.createElement('article');
+  c.className='card';c.dataset.cat=it[0];
+  c.innerHTML='<div class="media"><img src="'+U+it[4]+'?auto=format&fit=crop&w=700&q=80" alt="'+esc(it[5])+'" loading="lazy" onerror="this.style.display=\'none\'"></div>'+
+   '<div class="body"><span class="cat">'+it[0]+'</span><h3>'+esc(it[1])+'</h3><p>'+it[2]+'</p>'+
+   '<div class="foot"><span class="price">'+it[3]+'</span><button class="btn order" data-i="'+i+'">Order / Inquire</button></div></div>';
+  grid.appendChild(c);
+ });
+
+ /* mobile nav */
+ var burger=document.getElementById('burger'),links=document.getElementById('links');
+ function setNav(open){links.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);burger.firstElementChild.className=open?'fa-solid fa-xmark':'fa-solid fa-bars';}
+ burger.addEventListener('click',function(){setNav(!links.classList.contains('open'));});
+ links.addEventListener('click',function(e){if(e.target.tagName==='A')setNav(false);});
+
+ /* menu filter */
+ var tabs=document.querySelectorAll('.tab[data-f]');
+ tabs.forEach(function(t){t.addEventListener('click',function(){
+  tabs.forEach(function(x){x.classList.remove('active');});t.classList.add('active');
+  var f=t.dataset.f,cards=grid.children;
+  Array.prototype.forEach.call(cards,function(c){c.classList.add('hide');});
+  setTimeout(function(){
+   Array.prototype.forEach.call(cards,function(c){
+    var show=f==='all'||c.dataset.cat===f;
+    c.style.display=show?'':'none';
+    if(show)requestAnimationFrame(function(){c.classList.remove('hide');});
+   });
+  },280);
+ });});
+
+ /* form */
+ var form=document.getElementById('form'),$=function(id){return document.getElementById(id);};
+ function today(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+ $('date').min=today();
+ $('phone').addEventListener('input',function(){this.value=this.value.replace(/\D/g,'');});
+
+ grid.addEventListener('click',function(e){
+  var b=e.target.closest('.order');if(!b)return;
+  var it=items[b.dataset.i];
+  $('type').value=it[0]==='Custom Cakes'?'Custom Theme Cake':'Pastries & Party Snacks';
+  $('notes').value='Item: '+it[1]+' ('+it[3]+')\n';
+  $('ok').style.display='none';form.style.display='';
+  $('contact').scrollIntoView({behavior:'smooth'});
+  setTimeout(function(){$('name').focus({preventScroll:true});},600);
+ });
+
+ function flag(id,bad){$(id).classList.toggle('bad',bad);return !bad;}
+ form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=$('name').value.trim(),phone=$('phone').value.trim(),date=$('date').value;
+  var a=flag('f-name',name.length<2);
+  var b=flag('f-phone',!/^[6-9]\d{9}$/.test(phone)&&!/^\d{10}$/.test(phone));
+  var c=flag('f-date',date!==''&&date<today());
+  if(!(a&&b&&c))return;
+  var msg='Hi The Bake Oven! I would like to place an order.\n'+
+   'Name: '+name+'\nPhone: '+phone+'\nOrder type: '+$('type').value+'\n'+
+   'Details: '+($('notes').value.trim()||'Not specified')+'\n'+
+   'Preferred date: '+(date?date.split('-').reverse().join('/'):'Not specified');
+  var url='https://wa.me/916232263342?text='+encodeURIComponent(msg);
+  $('ok-name').textContent=name;$('ok-link').href=url;
+  form.style.display='none';$('ok').style.display='block';
+  $('ok').scrollIntoView({behavior:'smooth',block:'center'});
+  window.open(url,'_blank','noopener');
+ });
+ $('again').addEventListener('click',function(){form.reset();$('ok').style.display='none';form.style.display='';});
+})();
+</script>
+</body>
+</html>
